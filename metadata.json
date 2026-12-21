@@ -1,0 +1,6 @@
+{
+  "name": "NutriLens Food Analysis AI",
+  "description": "AI-powered food image recognition, nutritional estimation with Chart.js visualizations, meal history dashboard, and nutrition assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
